@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.zip
+cleaned_train.csv
+data/*/*
+starter_kit/*
+submissions/*
+!.gitkeep
