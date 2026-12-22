@@ -1,6 +1,25 @@
 # DIQ-Challenge-
 Data and Information Quality Challenge - Politecnico Di Milano
 
+## Notebook index
+
+| Version | Notebook | What to look for |
+|---|---|---|
+| V1 | [01 Flight preprocessing](notebooks/01_flight_preprocessing.ipynb) | Original cleaning rules and baseline results |
+| V3 | [03 V3 investigation](research_v3/03_v3_investigation.ipynb) | Weather estimates, capping and the V1 comparison |
+| V6 | [06 V6 investigation](research_v6/06_v6_investigation.ipynb) | V1, V3 and V6 side by side, with reserved-date results |
+
+## V6 quick start
+
+From the repository root with a Python 3.12 environment activated, run
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m research_v6.build "Blend 30 features"
+```
+
+The build produces `cleaned_train.csv` and `submission.zip` in `research_v6/builds/blend-30-features/`. See the [V6 report and reproduction instructions](research_v6/README.md) for the alternative candidate, test commands and evaluation results.
+
 ## V3 flight cleaning
 
 [Read the comparison with V1](research_v3/V3_vs_V1.md) · [Open the executed notebook](research_v3/03_v3_investigation.ipynb) · [Run the simulations and check the CSV hashes](research_v3/README.md)
