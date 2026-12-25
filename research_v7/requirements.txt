@@ -1,0 +1,8 @@
+-r ../requirements-dev.txt
+catboost==1.2.8
+xgboost-cpu==3.0.4; sys_platform == "linux" and platform_machine == "x86_64"
+xgboost==3.0.4; sys_platform != "linux" or platform_machine != "x86_64"
+graphviz==0.21
+plotly==6.1.2
+narwhals==1.41.0
+six==1.17.0
